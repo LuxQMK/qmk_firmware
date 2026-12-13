@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [0.3.7] - Unreleased / In Development
+
+### Changed
+- **QMK Upstream Sync (`upstream-qmk/master`)**: Merged `qmk/qmk_firmware` `master` into `develop`, including the NK65 Gen2 FN layer keymap update (`Update NK65 Gen2 Keymap (#26508)`).
+
+---
+
 ## [0.3.6] - 2026-11-21
 
 ### Changed
